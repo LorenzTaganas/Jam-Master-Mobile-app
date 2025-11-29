@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533420612726",
+    "project_id": "musicquizproject-8f42d",
+    "storage_bucket": "musicquizproject-8f42d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533420612726:android:1fe125667b5418f474d357",
+        "android_client_info": {
+          "package_name": "com.example.musicquizproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAj9WsvlNLLB4NMbLvxDaaUB28nFdHpyR4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

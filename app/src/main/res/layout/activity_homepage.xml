@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Homepage"
+    android:orientation="vertical"
+    android:weightSum="100"
+    android:background="@drawable/gradientbg2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:gravity="bottom"
+        android:layout_weight="36">
+
+        <ImageView
+            android:paddingTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:contentDescription="Logo"
+            android:src="@drawable/logo" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_weight="54">
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="350dp"
+            android:layout_height="60dp"
+            android:text="Start Game"
+            android:shadowColor="#88000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            android:elevation="8dp"
+            android:textAllCaps="false"
+            android:textSize="23sp"
+            android:fontFamily="@font/luckyguyfont"
+            android:textColor="@color/white"
+            android:background="@drawable/menubutton"
+            android:layout_gravity="center"/>
+
+        <Button
+            android:id="@+id/btnHowtoplay"
+            android:layout_width="350dp"
+            android:layout_height="60dp"
+            android:text="How to Play?"
+            android:layout_marginTop="20dp"
+            android:shadowColor="#88000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            android:textAllCaps="false"
+            android:elevation="8dp"
+            android:textSize="23sp"
+            android:fontFamily="@font/luckyguyfont"
+            android:background="@drawable/menubutton"
+            android:textColor="#ffff"
+            android:layout_gravity="center"/>
+
+        <Button
+            android:id="@+id/btnQuit"
+            android:layout_width="350dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="30dp"
+            android:shadowColor="#88000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            android:textSize="23sp"
+            android:elevation="8dp"
+            android:text="Quit"
+            android:fontFamily="@font/luckyguyfont"
+            android:textColor="@color/white"
+            android:textAllCaps="false"
+            android:background="@drawable/menubutton"
+            android:layout_gravity="center"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="10"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textColor="@color/black"
+            android:text="v1.0.0 | © 2025 Jam Master"/>
+    </LinearLayout>
+</LinearLayout>

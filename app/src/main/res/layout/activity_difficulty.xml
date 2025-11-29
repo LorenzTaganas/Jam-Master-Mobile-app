@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DifficultyActivity"
+    android:orientation="vertical"
+    android:background="@drawable/gradientbg2"
+    android:paddingTop="24dp"
+    android:paddingBottom="16dp">
+
+    <!-- Top Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="16dp"
+            android:background="@drawable/previous" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Select Difficulty"
+            android:textColor="@android:color/white"
+            android:textSize="28sp"
+            android:fontFamily="@font/luckyguyfont"
+            android:shadowColor="#80000000"
+            android:shadowDx="10"
+            android:shadowDy="10"
+            android:shadowRadius="1"/>
+    </LinearLayout>
+
+    <!-- Genre Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Genre: "
+            android:textColor="@android:color/white"
+            android:textSize="28sp"
+            android:fontFamily="@font/luckyguyfont"
+            android:shadowColor="#80000000"
+            android:shadowDx="10"
+            android:shadowDy="10"
+            android:shadowRadius="1" />
+
+        <TextView
+            android:id="@+id/tvCurrentGenre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="pop"
+            android:textColor="@android:color/white"
+            android:textSize="28sp"
+            android:fontFamily="@font/luckyguyfont"
+            android:shadowColor="#80000000"
+            android:shadowDx="10"
+            android:shadowDy="10"
+            android:shadowRadius="1" />
+    </LinearLayout>
+
+    <!-- Difficulty Cards Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- EASY -->
+        <LinearLayout
+            android:id="@+id/btnEasy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:paddingVertical="30dp"
+            android:paddingLeft="35dp"
+            android:orientation="vertical"
+            android:elevation="4dp"
+            android:background="@drawable/difficultybtneasy"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingRight="5dp"
+                    android:text="Easy"
+                    android:textColor="#FFFFFF"
+                    android:textSize="36sp"
+                    android:paddingTop="5dp"
+                    android:shadowColor="#80000000"
+                    android:shadowDx="10"
+                    android:shadowDy="10"
+                    android:shadowRadius="1"
+                    android:fontFamily="@font/luckyguyfont"
+                    android:gravity="start" />
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="20dp"
+                    android:layout_gravity="start"
+                    android:src="@drawable/star" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/easyScoreText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="High Score: 0"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="@font/poppins" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Plays for 30 seconds"
+                android:textColor="#EDEDED"
+                android:textSize="14sp"
+                android:fontFamily="@font/poppins" />
+        </LinearLayout>
+
+        <!-- MEDIUM -->
+        <LinearLayout
+            android:id="@+id/btnMedium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:paddingVertical="30dp"
+            android:paddingLeft="35dp"
+            android:orientation="vertical"
+            android:elevation="4dp"
+            android:background="@drawable/difficultybtnmed"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingRight="5dp"
+                    android:text="Medium"
+                    android:textColor="#FFFFFF"
+                    android:textSize="36sp"
+                    android:paddingTop="5dp"
+                    android:shadowColor="#80000000"
+                    android:shadowDx="10"
+                    android:shadowDy="10"
+                    android:shadowRadius="1"
+                    android:fontFamily="@font/luckyguyfont"
+                    android:gravity="start" />
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="20dp"
+                    android:layout_gravity="start"
+                    android:src="@drawable/star" />
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="start"
+                    android:layout_marginLeft="5dp"
+                    android:src="@drawable/star" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/mediumScoreText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="High Score: 0"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="@font/poppins" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Plays for 15 seconds"
+                android:textColor="#EDEDED"
+                android:textSize="14sp"
+                android:fontFamily="@font/poppins" />
+        </LinearLayout>
+
+        <!-- HARD -->
+        <LinearLayout
+            android:id="@+id/btnHard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:paddingVertical="30dp"
+            android:paddingLeft="35dp"
+            android:orientation="vertical"
+            android:elevation="4dp"
+            android:background="@drawable/difficultybtnhard"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingRight="5dp"
+                    android:text="Hard"
+                    android:textColor="#FFFFFF"
+                    android:textSize="36sp"
+                    android:paddingTop="5dp"
+                    android:shadowColor="#80000000"
+                    android:shadowDx="10"
+                    android:shadowDy="10"
+                    android:shadowRadius="1"
+                    android:fontFamily="@font/luckyguyfont"
+                    android:gravity="start" />
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="20dp"
+                    android:layout_gravity="start"
+                    android:src="@drawable/star" />
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="start"
+                    android:layout_marginLeft="5dp"
+                    android:src="@drawable/star" />
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="start"
+                    android:layout_marginLeft="5dp"
+                    android:src="@drawable/star" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/hardScoreText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="High Score: 0"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="@font/poppins" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Plays for 10 seconds"
+                android:textColor="#EDEDED"
+                android:textSize="14sp"
+                android:fontFamily="@font/poppins" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

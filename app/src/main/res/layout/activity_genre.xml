@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/grd"
+    android:orientation="vertical"
+    tools:context=".Genre">
+
+    <!-- Main Content (weighted) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="90"
+        android:orientation="vertical"
+        android:weightSum="100">
+
+        <!-- Main content goes here -->
+        <LinearLayout
+            android:id="@+id/mainContent"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <!-- Welcome Bar -->
+            <TextView
+                android:id="@+id/welcomeText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/topmenubg"
+                android:fontFamily="@font/luckyguyfont"
+                android:gravity="start|center"
+                android:paddingHorizontal="25dp"
+                android:paddingVertical="8dp"
+                android:shadowColor="#000000"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="1"
+                android:text="Welcome Player name!"
+                android:textAllCaps="true"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
+
+            <!-- Title Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnBack"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginRight="16dp"
+                    android:background="@drawable/previous" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/luckyguyfont"
+                    android:shadowColor="#80000000"
+                    android:shadowDx="10"
+                    android:shadowDy="10"
+                    android:shadowRadius="1"
+                    android:text="Music Categories"
+                    android:textAllCaps="true"
+                    android:textColor="@color/white"
+                    android:textSize="30sp" />
+            </LinearLayout>
+
+            <!-- Genre Cards Grid (fills available space) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <!-- Row 1 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:id="@+id/btnAll"
+                        android:layout_width="180dp"
+                        android:layout_height="130dp"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/tophitsbtn"
+                        android:clickable="true"
+                        android:elevation="2dp"
+                        android:focusable="true"
+                        android:gravity="start"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/luckyguyfont"
+                            android:gravity="center"
+                            android:text="Top Hits"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:paddingLeft="70dp"
+                            android:src="@drawable/crown" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btnElectronic"
+                        android:layout_width="180dp"
+                        android:layout_height="130dp"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/electronicbtn"
+                        android:clickable="true"
+                        android:elevation="2dp"
+                        android:focusable="true"
+                        android:gravity="start"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/luckyguyfont"
+                            android:gravity="center"
+                            android:text="Electronic"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:paddingLeft="70dp"
+                            android:src="@drawable/electronic" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Row 2 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:id="@+id/btnPop"
+                        android:layout_width="180dp"
+                        android:layout_height="130dp"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/popbtn"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="start"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/luckyguyfont"
+                            android:gravity="center"
+                            android:text="Pop"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:paddingLeft="70dp"
+                            android:src="@drawable/pop" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btnRock"
+                        android:layout_width="180dp"
+                        android:layout_height="130dp"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/rockbtn"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="start"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/luckyguyfont"
+                            android:gravity="center"
+                            android:text="Rock"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:paddingLeft="70dp"
+                            android:src="@drawable/rock" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Row 3 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:id="@+id/btnHiphop"
+                        android:layout_width="180dp"
+                        android:layout_height="130dp"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/hiphopbtn"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="start"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/luckyguyfont"
+                            android:gravity="center"
+                            android:text="Hip-Hop"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:paddingLeft="70dp"
+                            android:src="@drawable/hiphop" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btnCountry"
+                        android:layout_width="180dp"
+                        android:layout_height="130dp"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/countrybtn"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="start"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/luckyguyfont"
+                            android:gravity="center"
+                            android:text="Country"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:paddingLeft="70dp"
+                            android:src="@drawable/country" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Row 4 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:id="@+id/btnJazz"
+                        android:layout_width="180dp"
+                        android:layout_height="130dp"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/jazzbtn"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="start"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/luckyguyfont"
+                            android:gravity="center"
+                            android:text="Jazz"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:paddingLeft="70dp"
+                            android:src="@drawable/jazz" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btnClassical"
+                        android:layout_width="180dp"
+                        android:layout_height="130dp"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/classicalbtn"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="start"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="10dp"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="@font/luckyguyfont"
+                            android:gravity="center"
+                            android:text="Classical"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <ImageView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:paddingLeft="70dp"
+                            android:src="@drawable/classical" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Bottom Navigation Bar -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/menubar"
+        android:paddingTop="15dp"
+        app:itemIconSize="50dp"
+        app:itemIconTint="@drawable/item_selector"
+        app:itemRippleColor="@android:color/transparent"
+        app:labelVisibilityMode="unlabeled"
+        app:menu="@menu/bottom_menu" />
+</LinearLayout>

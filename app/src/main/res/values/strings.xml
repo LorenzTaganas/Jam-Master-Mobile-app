@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Jam Master</string>
+    <string-array name="genre_array">
+        <item>All</item>
+        <item>Pop</item>
+        <item>Rock</item>
+        <item>Jazz</item>
+        <item>Classical</item>
+        <item>Hip-Hop/Rap</item>
+        <item>Country</item>
+        <item>Electronic</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="difficulty_array">
+        <item>All</item>
+        <item>Easy</item>
+        <item>Medium</item>
+        <item>Hard</item>
+    </string-array>
+    <string name="pause">Pause</string>
+</resources>

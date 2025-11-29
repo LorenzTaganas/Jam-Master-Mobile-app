@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="@drawable/bluebg"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/deleteTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="18dp"
+        android:fontFamily="@font/luckyguyfont"
+        android:gravity="center"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="1"
+        android:text="Remove from Favorites"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/deleteMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Are you sure you want to remove this song from your favorites?"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:fontFamily="@font/poppins"
+        android:gravity="center"
+        android:layout_marginBottom="28dp"/>
+
+    <Button
+        android:id="@+id/btnDeleteConfirm"
+        android:layout_width="220dp"
+        android:layout_height="50dp"
+        android:background="@drawable/buttonmenuu"
+        android:text="Remove"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/luckyguyfont"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnDeleteCancel"
+        android:layout_width="220dp"
+        android:layout_height="50dp"
+        android:background="@drawable/buttonmenuu"
+        android:text="Cancel"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/luckyguyfont"/>
+</LinearLayout>
